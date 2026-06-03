@@ -13,7 +13,6 @@ Hi👋 I'm Rajeswari
 - CSS
 - JavaScript
 - SQL
-- Git & GitHub
 
 📂 Projects:
    
